@@ -1,1 +1,476 @@
-hi bro
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Weather News — December 9, 2026</title>
+    <meta name="description"
+        content="Today's weather news and live conditions for December 9, 2026: Cyclonic Storm Kaani, North India Western Disturbance, and global weather updates." />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7129718359200150"
+        crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg: #0b1320;
+            --surface: #131e33;
+            --surface-alt: #192742;
+            --border: #263859;
+            --text: #eef3fb;
+            --muted: #9eb0cc;
+            --accent: #38bdf8;
+            --warn: #f59e0b;
+            --alert: #ef4444;
+            --ok: #34d399;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+            background: radial-gradient(circle at top right, #162a4a 0%, var(--bg) 55%);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 24px 18px 48px;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 24px;
+        }
+
+        .brand h1 {
+            font-size: 1.75rem;
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand p {
+            color: var(--muted);
+            font-size: 0.92rem;
+            margin-top: 2px;
+        }
+
+        .date-pill {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 600;
+        }
+
+        .alert-banner {
+            background: linear-gradient(90deg, rgba(239, 68, 68, 0.16), rgba(245, 158, 11, 0.12));
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+
+        .badge-alert {
+            background: var(--alert);
+            color: #fff;
+        }
+
+        .badge-warn {
+            background: var(--warn);
+            color: #111827;
+        }
+
+        .badge-info {
+            background: var(--accent);
+            color: #082f49;
+        }
+
+        .badge-global {
+            background: var(--ok);
+            color: #064e3b;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1.7fr 1fr;
+            gap: 22px;
+            align-items: start;
+        }
+
+        @media (max-width: 840px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .lead-story {
+            background: linear-gradient(160deg, var(--surface-alt), var(--surface));
+            margin-bottom: 20px;
+        }
+
+        .lead-story h2 {
+            font-size: 1.45rem;
+            margin: 10px 0 10px;
+            line-height: 1.3;
+        }
+
+        .story-meta {
+            color: var(--muted);
+            font-size: 0.84rem;
+            margin-bottom: 12px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+
+        .news-card h3 {
+            font-size: 1.08rem;
+            margin: 10px 0 8px;
+            line-height: 1.35;
+        }
+
+        .news-card p,
+        .lead-story p {
+            color: #d6e1f2;
+            font-size: 0.94rem;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .widget-title {
+            font-size: 1.05rem;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .city-select {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 0.94rem;
+            margin-bottom: 14px;
+        }
+
+        .weather-box {
+            background: var(--surface-alt);
+            border-radius: 10px;
+            padding: 16px;
+        }
+
+        .temp-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+
+        .temp-main {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .weather-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            font-size: 0.86rem;
+            color: var(--muted);
+        }
+
+        .watchlist {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .watchlist li {
+            padding: 10px 12px;
+            background: var(--surface-alt);
+            border-radius: 8px;
+            font-size: 0.89rem;
+        }
+
+        .watchlist strong {
+            display: block;
+            color: var(--text);
+            margin-bottom: 2px;
+        }
+
+        .watchlist span {
+            color: var(--muted);
+        }
+
+        footer {
+            margin-top: 36px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <h1>Daily Weather News</h1>
+                <p>Regional &amp; global meteorology briefing</p>
+            </div>
+            <div class="date-pill">Wednesday, December 9, 2026</div>
+        </header>
+
+        <div class="alert-banner">
+            <span class="badge badge-alert">Weather Alert</span>
+            <span><strong>Cyclonic Storm 'Kaani'</strong> is intensifying over the southwest Bay of Bengal &amp;
+                equatorial Indian Ocean; high alert issued for Sri Lanka and the Maldives.</span>
+        </div>
+
+        <div class="layout">
+            <main>
+                <article class="card lead-story">
+                    <span class="badge badge-alert">Top Story</span>
+                    <h2>Cyclonic Storm 'Kaani' Expected to Strengthen into a Severe Cyclone</h2>
+                    <div class="story-meta">Indian Ocean &bull; Updated Dec 9, 2026</div>
+                    <p>
+                        A deep depression over the equatorial Indian Ocean and southwest Bay of Bengal has intensified
+                        into
+                        <strong>Cyclonic Storm 'Kaani'</strong>. Meteorological models indicate the system is tracking
+                        west-southwestwards
+                        away from the Indian mainland while gaining strength toward a Severe Cyclonic Storm. Authorities
+                        in
+                        <strong>Sri Lanka</strong> and the <strong>Maldives</strong> remain on high alert ahead of rough
+                        seas, squally winds,
+                        and heavy rainfall expected through December 11.
+                    </p>
+                </article>
+
+                <section class="news-grid">
+                    <article class="card news-card">
+                        <span class="badge badge-warn">North India</span>
+                        <h3>Western Disturbance Brings Snow &amp; Rain</h3>
+                        <p>
+                            An active Western Disturbance is sweeping into northwestern India starting late December 9,
+                            bringing
+                            widespread rain and heavy snowfall to <strong>Jammu &amp; Kashmir, Himachal Pradesh, and
+                                Uttarakhand</strong>.
+                            Cold-day advisories have been issued for isolated hill pockets.
+                        </p>
+                    </article>
+
+                    <article class="card news-card">
+                        <span class="badge badge-info">Plains Forecast</span>
+                        <h3>Temperature Drop Across Delhi, Punjab &amp; Haryana</h3>
+                        <p>
+                            Adjoining northern plains—including <strong>Punjab, Haryana, Delhi, and West Uttar
+                                Pradesh</strong>—are
+                            braced for scattered showers and gusty winds, followed by a sharp drop in minimum
+                            temperatures over the
+                            next 48 hours.
+                        </p>
+                    </article>
+
+                    <article class="card news-card">
+                        <span class="badge badge-global">Global Watch</span>
+                        <h3>Rare Twin Cyclones Active in the Indian Ocean</h3>
+                        <p>
+                            Meteorologists are tracking two simultaneous tropical systems on opposite sides of the
+                            Equator:
+                            Cyclonic Storm Kaani in the north and <strong>Intense Tropical Cyclone Bertrand</strong> in
+                            the southern
+                            Indian Ocean, packing gusts near 285 km/h well away from major landmasses.
+                        </p>
+                    </article>
+
+                    <article class="card news-card">
+                        <span class="badge badge-global">Climate Science</span>
+                        <h3>New Study Assesses Atlantic Ocean Currents</h3>
+                        <p>
+                            Climate researchers published new findings on the Atlantic Meridional Overturning
+                            Circulation (AMOC),
+                            indicating that while warming continues to weaken the current system, a complete collapse
+                            causing a
+                            European deep freeze this century remains unlikely.
+                        </p>
+                    </article>
+                </section>
+            </main>
+
+            <aside class="sidebar">
+                <section class="card">
+                    <div class="widget-title">
+                        <strong>Live Local Conditions</strong>
+                        <span id="live-status" class="badge badge-info">Live</span>
+                    </div>
+                    <label for="city-select"
+                        style="display:block; font-size:0.85rem; color:var(--muted); margin-bottom:6px;">
+                        Select a city
+                    </label>
+                    <select id="city-select" class="city-select">
+                        <option value="28.6139,77.2090,New Delhi">New Delhi, India</option>
+                        <option value="19.0760,72.8777,Mumbai">Mumbai, India</option>
+                        <option value="12.9716,77.5946,Bengaluru">Bengaluru, India</option>
+                        <option value="4.1755,73.5093,Malé">Malé, Maldives</option>
+                        <option value="51.5072,-0.1276,London">London, UK</option>
+                        <option value="40.7128,-74.0060,New York">New York, USA</option>
+                    </select>
+
+                    <div class="weather-box">
+                        <div class="temp-row">
+                            <div>
+                                <div id="city-name" style="font-weight:600;">New Delhi</div>
+                                <div id="weather-desc" style="font-size:0.88rem; color:var(--muted);">Loading
+                                    forecast...</div>
+                            </div>
+                            <div id="temp-main" class="temp-main">--°C</div>
+                        </div>
+                        <div class="weather-details">
+                            <div>Wind: <strong id="wind-speed">-- km/h</strong></div>
+                            <div>Humidity: <strong id="humidity">--%</strong></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="card">
+                    <div class="widget-title">
+                        <strong>Regional Advisories</strong>
+                    </div>
+                    <ul class="watchlist">
+                        <li>
+                            <strong>Western Himalayas</strong>
+                            <span>Heavy snow &amp; travel disruptions possible Dec 9–11</span>
+                        </li>
+                        <li>
+                            <strong>Maldives &amp; Sri Lanka Coast</strong>
+                            <span>Fishermen advised not to venture into rough seas</span>
+                        </li>
+                        <li>
+                            <strong>Northwest Plains</strong>
+                            <span>Light rain &amp; brisk chill expected mid-week</span>
+                        </li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+
+        <footer>
+            Daily Weather News &bull; Live conditions powered by Open-Meteo
+        </footer>
+    </div>
+
+    <script>
+        const weatherCodes = {
+            0: "Clear sky",
+            1: "Mainly clear",
+            2: "Partly cloudy",
+            3: "Overcast",
+            45: "Fog",
+            48: "Rime fog",
+            51: "Light drizzle",
+            53: "Moderate drizzle",
+            61: "Light rain",
+            63: "Moderate rain",
+            65: "Heavy rain",
+            71: "Light snow",
+            73: "Moderate snow",
+            75: "Heavy snow",
+            80: "Rain showers",
+            95: "Thunderstorm"
+        };
+
+        const citySelect = document.getElementById("city-select");
+        const cityNameEl = document.getElementById("city-name");
+        const descEl = document.getElementById("weather-desc");
+        const tempEl = document.getElementById("temp-main");
+        const windEl = document.getElementById("wind-speed");
+        const humidityEl = document.getElementById("humidity");
+        const statusEl = document.getElementById("live-status");
+
+        async function loadWeather() {
+            const [lat, lon, label] = citySelect.value.split(",");
+            cityNameEl.textContent = label;
+            descEl.textContent = "Updating...";
+
+            try {
+                const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m`;
+                const res = await fetch(url);
+                if (!res.ok) throw new Error("Network response failed");
+                const data = await res.json();
+                const cur = data.current;
+
+                tempEl.textContent = `${Math.round(cur.temperature_2m)}°C`;
+                windEl.textContent = `${Math.round(cur.wind_speed_10m)} km/h`;
+                humidityEl.textContent = `${cur.relative_humidity_2m}%`;
+                descEl.textContent = weatherCodes[cur.weather_code] || "Current conditions";
+                statusEl.textContent = "Live";
+            } catch (err) {
+                descEl.textContent = "Offline / unavailable";
+                tempEl.textContent = "--°C";
+                windEl.textContent = "-- km/h";
+                humidityEl.textContent = "--%";
+                statusEl.textContent = "Offline";
+            }
+        }
+
+        citySelect.addEventListener("change", loadWeather);
+        loadWeather();
+    </script>
+</body>
+
+</html>
