@@ -11,11 +11,12 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
   - Ensure it is fully responsive across mobile and desktop.
 - **Primary CTA & Official Links:**
   - **Direct Hiring / Booking WhatsApp:** `https://wa.me/918098905135` (displaying `+91 80989 05135`).
+  - **Contact Email:** `mailto:support@blindmonk.in` (`support@blindmonk.in`).
   - **Job Portal (Where All Job Posts Are Published):** `https://jobhunter.blindmonk.in/`
   - **WhatsApp Channel:** `https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K`
   - **LinkedIn Page:** `https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/`
 - **Accuracy Guardrails:**
-  - Keep all pricing, percentages, durations, URLs, and contact details **exact** (`INR 1,000 for 10 days`, `20% of the candidate's annual salary`, `+91 80989 05135`, `https://jobhunter.blindmonk.in/`).
+  - Keep all pricing, percentages, durations, URLs, and contact details **exact** (`INR 1,000 for 10 days`, `20% of the candidate's annual salary`, `+91 80989 05135`, `support@blindmonk.in`, `https://jobhunter.blindmonk.in/`).
 
 ---
 
@@ -58,7 +59,7 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
 > - **End-to-End Hiring:** Custom-question interviews & candidate shortlisting (20% of annual salary)
 > - **Referral Rewards:** Earn your company referral bonus + an agreed commission share when candidates we connect you with get hired
 >
-> **WhatsApp to Get Started:** [+91 80989 05135](https://wa.me/918098905135)
+> **WhatsApp to Get Started:** [+91 80989 05135](https://wa.me/918098905135) • **Email:** [support@blindmonk.in](mailto:support@blindmonk.in)
 >
 > **Follow & Browse Jobs:** [Jobhunter Portal](https://jobhunter.blindmonk.in/) • [WhatsApp Channel](https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K) • [LinkedIn](https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/)
 
@@ -69,11 +70,12 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
 - **WhatsApp Channel:** [https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K](https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K)
 - **LinkedIn Showcase Page:** [https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/](https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/)
 - **Direct WhatsApp Contact:** `+91 80989 05135` (`https://wa.me/918098905135`)
+- **Support & Hiring Email:** [support@blindmonk.in](mailto:support@blindmonk.in) (`mailto:support@blindmonk.in`)
 
 ---
 
 ## Technical Checklist for the AI Agent
-- [ ] Render the WhatsApp number `+91 80989 05135` as a clickable `https://wa.me/918098905135` button/link (`target="_blank" rel="noopener noreferrer"`).
+- [ ] Render the WhatsApp number `+91 80989 05135` as a clickable `https://wa.me/918098905135` button/link (`target="_blank" rel="noopener noreferrer"`) and `support@blindmonk.in` as a clickable `mailto:support@blindmonk.in` link.
 - [ ] Include clickable links for the **Job Portal** (`https://jobhunter.blindmonk.in/`), **WhatsApp Channel** (`https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K`), and **LinkedIn Page** (`https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/`), all opening safely in a new tab.
 - [ ] Clearly distinguish the **3 offerings** (Private Listing, End-to-End Hiring with Custom Interviews, and Referral Commission Sharing) using scannable badges, icons, or cards.
 - [ ] Ensure high contrast in both light and dark themes and zero horizontal overflow on mobile viewports.
