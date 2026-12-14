@@ -15,6 +15,7 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
   - **Job Portal (Where All Job Posts Are Published):** `https://jobhunter.blindmonk.in/`
   - **WhatsApp Channel:** `https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K`
   - **LinkedIn Page:** `https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/`
+  - **Resume Submission Form:** `https://forms.gle/mfqMwa9qkxWiV7Qt6`
 - **Accuracy Guardrails:**
   - Keep all pricing, percentages, durations, URLs, and contact details **exact** (`INR 1,000 for 10 days`, `20% of the candidate's annual salary`, `+91 80989 05135`, `support@blindmonk.in`, `https://jobhunter.blindmonk.in/`).
 
@@ -67,6 +68,7 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
 
 ## Official Channels & Links (Include as Quick-Action Buttons / Footer Links)
 - **Job Postings Website:** [https://jobhunter.blindmonk.in/](https://jobhunter.blindmonk.in/) *(all job posts are published here)*
+- **Share Your Resume:** [Submit your resume](https://forms.gle/mfqMwa9qkxWiV7Qt6) *(interested candidates can share their resumes so we can connect the right people with the right jobs)*
 - **WhatsApp Channel:** [https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K](https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K)
 - **LinkedIn Showcase Page:** [https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/](https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/)
 - **Direct WhatsApp Contact:** `+91 80989 05135` (`https://wa.me/918098905135`)
@@ -77,5 +79,6 @@ Integrate a high-converting, native-looking **Hiring Services** promotional sect
 ## Technical Checklist for the AI Agent
 - [ ] Render the WhatsApp number `+91 80989 05135` as a clickable `https://wa.me/918098905135` button/link (`target="_blank" rel="noopener noreferrer"`) and `support@blindmonk.in` as a clickable `mailto:support@blindmonk.in` link.
 - [ ] Include clickable links for the **Job Portal** (`https://jobhunter.blindmonk.in/`), **WhatsApp Channel** (`https://whatsapp.com/channel/0029Vb9ILzDHwXbAV6EAsw1K`), and **LinkedIn Page** (`https://www.linkedin.com/showcase/jobhunterbyblindmonk-in/`), all opening safely in a new tab.
+- [ ] Include a clickable **Resume Submission Form** link (`https://forms.gle/mfqMwa9qkxWiV7Qt6`) for interested candidates to share their resumes.
 - [ ] Clearly distinguish the **3 offerings** (Private Listing, End-to-End Hiring with Custom Interviews, and Referral Commission Sharing) using scannable badges, icons, or cards.
 - [ ] Ensure high contrast in both light and dark themes and zero horizontal overflow on mobile viewports.
